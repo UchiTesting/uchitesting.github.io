@@ -1,6 +1,14 @@
 Pro Tips
 ========
 
+## Aliases
+
+A few aliases I like
+
+```
+alias glo='git log --oneline'
+alias gg='git log --graph --pretty="%C(yellow) %h %C(blue)%ad %C(red) %s " --date=human'
+```
 
 ## Dealing with branches
 
@@ -26,6 +34,27 @@ If the branch never had a remote then simply delete the branch using `-D` switch
 `git branch -D my-safe-to-delete-branch`
 
 ### Getting intel about branches
+
+#### Log
+
+Displays the history of a branch
+
+##### Lookup into a commit
+
+`git log -S 'StringTobeSearched' --source --all`
+
+#### Diff
+
+Observe differences between 2 objects
+
+`git diff {commit}` : Displays the changes in a commit
+`git diff --[staged|cached]` : Display changes in staging area
+`git diff HEAD` : Disply changes in the working area (not staged)
+
+##### Diff between 2 folders
+
+`git --no-pager diff --no-index path1 path2`
+The `--no-index` allows doing such comparison outside of any repository. Any folder on the filesystem could be compared.
 
 #### Knowing the branch origin
 
